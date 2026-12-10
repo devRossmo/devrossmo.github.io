@@ -22,10 +22,10 @@ function Pill({ top, text, textTop }: { top: number; text: string; textTop: numb
   return (
     <>
       <div className="absolute left-[36px] w-[508px] h-[116px] flex items-center justify-center" style={{ top }}>
-        <div className="h-[82.6px] w-[503.9px] rounded-[150px] bg-[#d9d9d9] -rotate-[3.78deg]" />
+        <div className="flex-none h-[82.6px] w-[503.9px] rounded-[150px] bg-[#d9d9d9] -rotate-[3.78deg]" />
       </div>
       <div className={`absolute left-[36px] w-[508px] h-[116px] flex items-center justify-center`} style={{ top }}>
-        <p className={`${semi} -rotate-[3.78deg] text-[48px] text-black text-center w-[464px]`}>{text}</p>
+        <p className={`${semi} flex-none -rotate-[3.78deg] text-[48px] text-black text-center w-[464px]`}>{text}</p>
       </div>
     </>
   )
@@ -42,7 +42,7 @@ export default function App() {
 
   return (
     <div style={{ width: '100%', height: H * scale, overflow: 'hidden' }}>
-      <div className="relative overflow-hidden" style={{ width: W, height: H, transform: `scale(${scale})`, transformOrigin: 'top left', backgroundImage: bg }}>
+      <div className="relative overflow-hidden leading-[1.13]" style={{ width: W, height: H, transform: `scale(${scale})`, transformOrigin: 'top left', backgroundImage: bg }}>
         <div className="dotted absolute left-0 top-0 blur-[2px]" style={{ width: W, height: H }} />
 
         <div className="absolute left-1/2 -translate-x-1/2 top-[172px] w-[1412px] h-0">
@@ -54,16 +54,16 @@ export default function App() {
 
         {/* Heading */}
         <div className="absolute flex items-center justify-center left-[71px] top-[212px] w-[1004.9px] h-[553.1px]">
-          <p className={`${semi} -rotate-[5.1deg] w-[967px] h-[469px] text-white leading-[0]`}>
-            <span className="text-[128px] leading-normal">I’m a </span>
-            <span className="text-[138px] leading-normal">3D</span>
-            <span className="text-[128px] leading-normal"> modeler and </span>
-            <span className="text-[138px] leading-normal">GUI</span>
-            <span className="text-[128px] leading-normal"> designer</span>
+          <p className={`${semi} flex-none -rotate-[5.1deg] w-[967px] h-[469px] text-white leading-[0]`}>
+            <span className="text-[128px] leading-[1.13]">I’m a </span>
+            <span className="text-[138px] leading-[1.13]">3D</span>
+            <span className="text-[128px] leading-[1.13]"> modeler and </span>
+            <span className="text-[138px] leading-[1.13]">GUI</span>
+            <span className="text-[128px] leading-[1.13]"> designer</span>
           </p>
         </div>
         <div className="absolute flex items-center justify-center left-[34px] top-[300px] w-[46.3px] h-[518.9px]">
-          <div className="rotate-[84.9deg] relative h-0 w-[520.9px]">
+          <div className="flex-none rotate-[84.9deg] relative h-0 w-[520.9px]">
             <img alt="" src={`${A}/695e4ff88470da3e.svg`} className="absolute max-w-none w-full h-full" style={{ top: -11, height: 11 }} />
           </div>
         </div>
@@ -74,34 +74,34 @@ export default function App() {
           <p className="text-[40px]">Game Designer</p>
         </div>
         <div className="absolute flex items-center justify-center left-[144px] top-[141.9px] w-[453px] h-[24.6px]">
-          <div className="-rotate-[1.34deg] w-[452.8px] h-[14.1px]">
+          <div className="flex-none -rotate-[1.34deg] w-[452.8px] h-[14.1px]">
             <img alt="" src={`${A}/3d82b9766474facb.svg`} className="w-full h-full max-w-none" />
           </div>
         </div>
 
         {/* CTA */}
         <div className="absolute flex items-center justify-center left-[792px] top-[718px] w-[762.9px] h-[308.4px]">
-          <a href="#portfolio" className="block relative cursor-pointer overflow-hidden rotate-[3.58deg] w-[747.9px] h-[262.2px]">
+          <a href="#portfolio" className="flex-none block relative cursor-pointer overflow-hidden rotate-[3.58deg] w-[747.9px] h-[262.2px]">
             <div className="absolute left-0 top-0 w-[749.2px] h-[261.8px] rounded-[150px] bg-[#d9d9d9]" />
             <p className={`${semi} absolute left-[373.8px] -translate-x-1/2 top-[14px] w-[590px] h-[194px] text-[96px] text-center text-black`}>Check Portfolio</p>
             <div className="absolute flex items-center justify-center left-[585.9px] top-[60.2px] w-[68.8px] h-[37.4px]">
-              <div className="-rotate-[28.51deg] relative h-0 w-[78.3px]">
+              <div className="flex-none -rotate-[28.51deg] relative h-0 w-[78.3px]">
                 <img alt="" src={`${A}/f066d111ae4d0f9b.svg`} className="absolute max-w-none" style={{ left: '-33.18%', right: '-5.75%', top: -33.14, width: '138.9%', height: 66.3 }} />
               </div>
             </div>
           </a>
         </div>
-        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="absolute max-w-none" style={{ left: 561.7, top: 763.2 - 3.6, width: 615.7, height: 329.3 }} />
+        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="absolute max-w-none" style={{ left: 561.7, top: 761.4, width: 615.7, height: 326.1 }} />
 
         {/* Samples */}
         <div className="absolute flex items-center justify-center left-[1072.2px] top-[228.9px] w-[356.8px] h-[379.5px]">
-          <div className="-rotate-[3.13deg] relative w-[337.6px] h-[361.6px] bg-[#383838] overflow-hidden">
+          <div className="flex-none -rotate-[3.13deg] relative w-[337.6px] h-[361.6px] bg-[#383838] overflow-hidden">
             <img alt="" src={`${A}/65e4376416a082b3.png`} className="absolute max-w-none" style={{ height: '84.44%', left: '-22.84%', top: '6.46%', width: '160.83%' }} />
             <div className="absolute inset-0 shadow-[inset_0px_4px_108.3px_20px_#0000001a]" />
           </div>
         </div>
         <div className="absolute flex items-center justify-center left-[1318px] top-[362px] w-[396.6px] h-[416px]">
-          <div className="rotate-[10.27deg] relative w-[337.6px] h-[361.6px] bg-[#d9d9d9] shadow-[-28px_-49px_73.3px_1px_#00000040]">
+          <div className="flex-none rotate-[10.27deg] relative w-[337.6px] h-[361.6px] bg-[#d9d9d9] shadow-[-28px_-49px_73.3px_1px_#00000040]">
             <img alt="" src={`${A}/39a769cb0f4a918e.png`} className="absolute inset-0 w-full h-full max-w-none object-bottom" />
             <div className="absolute inset-0 shadow-[inset_0px_4px_61px_13px_#0000001a]" />
           </div>

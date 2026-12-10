@@ -9,14 +9,14 @@
 
 @font-face {
   font-family: 'Cascadia Mono:Regular';
-  src: url('https://static.figma.com/font/CascadiaMono_wght__1') format('woff2');
-  font-weight: 400;
+  src: url('/fonts/CascadiaMono.ttf') format('truetype');
+  font-weight: 200 700;
   font-style: normal;
 }
 @font-face {
   font-family: 'Cascadia Mono:SemiBold';
-  src: url('https://static.figma.com/font/CascadiaMono_wght__1') format('woff2');
-  font-weight: 600;
+  src: url('/fonts/CascadiaMono.ttf') format('truetype');
+  font-weight: 200 700;
   font-style: normal;
 }
 body { background: #141414; margin: 0; overflow-x: hidden; }
