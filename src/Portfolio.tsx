@@ -1,9 +1,8 @@
-import { useEffect, useState } from 'react'
+import Screen from './Screen'
 import { bg } from './Introduction'
 
 const A = '/assets'
 const W = 1728
-const H = 1117
 const semi = "absolute font-['Cascadia_Mono:SemiBold'] font-semibold text-white whitespace-nowrap"
 const note = 'absolute w-[167px] h-[294px] pl-[6px] border-l border-white text-white text-[20px] font-bold leading-[1.13]'
 const courier = { fontFamily: "'Courier New', Courier, monospace" }
@@ -20,18 +19,8 @@ function Sample({ left, top, src, img }: { left: number; top: number; src: strin
 }
 
 export default function Portfolio() {
-  const [scale, setScale] = useState(window.innerWidth / W)
-  useEffect(() => {
-    const f = () => setScale(window.innerWidth / W)
-    f()
-    window.addEventListener('resize', f)
-    return () => window.removeEventListener('resize', f)
-  }, [])
-
   return (
-    <div style={{ width: '100%', height: H * scale, overflow: 'hidden' }}>
-      <div className="relative overflow-hidden" style={{ width: W, height: H, transform: `scale(${scale})`, transformOrigin: 'top left', backgroundImage: bg }}>
-        <div className="dotted absolute left-0 top-0 blur-[2px]" style={{ width: W, height: H }} />
+    <Screen background={bg}>
 
         {/* Header */}
         <img alt="" src={`${A}/14333e5e0e70fcec.svg`} className="absolute left-[158px] top-[171px] w-[1412px] max-w-none" />
@@ -77,7 +66,6 @@ export default function Portfolio() {
 
         <p className="absolute left-[167px] top-[1073px] text-[20px] text-white" style={courier}>Projects shown won’t be given in commissions.</p>
         <p className="absolute right-0 top-[1094px] w-[327px] text-right text-[20px] text-[#ffffff75]" style={courier}>Made with Figma</p>
-      </div>
-    </div>
+    </Screen>
   )
 }

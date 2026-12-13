@@ -1,8 +1,6 @@
-import { useEffect, useState } from 'react'
+import Screen from './Screen'
 
 const A = '/assets'
-const W = 1728
-const H = 1117
 const semi = "font-['Cascadia_Mono:SemiBold'] font-semibold"
 
 export const bg = `linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(102,102,102,0.2) 100%), linear-gradient(90deg, rgba(7,40,0,0.2), rgba(7,40,0,0.2)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1728 1117' preserveAspectRatio='none'><g transform='matrix(1.8437 55.82 -86.353 2.8522 864 558.5)'><foreignObject x='-199.6' y='-199.6' width='399.2' height='399.2'><div xmlns='http://www.w3.org/1999/xhtml' style='background-image: conic-gradient(from 90deg, rgb(0,0,0) -86.758%, rgb(6,6,6) -80.512%, rgb(13,13,13) -74.265%, rgb(26,26,26) -61.772%, rgb(51,51,51) -36.787%, rgb(77,77,77) -11.801%, rgb(102,102,102) 13.184%, rgb(77,77,77) 13.199%, rgb(51,51,51) 13.213%, rgb(26,26,26) 13.228%, rgb(13,13,13) 13.235%, rgb(6,6,6) 13.238%, rgb(0,0,0) 13.242%, rgb(6,6,6) 19.488%, rgb(13,13,13) 25.735%, rgb(26,26,26) 38.228%, rgb(51,51,51) 63.213%, rgb(77,77,77) 88.199%, rgb(102,102,102) 113.18%); opacity:0.2; height:100%; width:100%;'></div></foreignObject></g></svg>"), linear-gradient(90deg, rgb(20,20,20), rgb(20,20,20))`
@@ -32,18 +30,8 @@ function Pill({ top, text, textTop }: { top: number; text: string; textTop: numb
 }
 
 export default function App() {
-  const [scale, setScale] = useState(1)
-  useEffect(() => {
-    const f = () => setScale(window.innerWidth / W)
-    f()
-    window.addEventListener('resize', f)
-    return () => window.removeEventListener('resize', f)
-  }, [])
-
   return (
-    <div style={{ width: '100%', height: H * scale, overflow: 'hidden' }}>
-      <div className="relative overflow-hidden leading-[1.13]" style={{ width: W, height: H, transform: `scale(${scale})`, transformOrigin: 'top left', backgroundImage: bg }}>
-        <div className="dotted absolute left-0 top-0 blur-[2px]" style={{ width: W, height: H }} />
+    <Screen background={bg}>
 
         <div className="absolute left-1/2 -translate-x-1/2 top-[172px] w-[1412px] h-0">
           <img alt="" src={`${A}/14333e5e0e70fcec.svg`} className="absolute max-w-none w-full" style={{ top: -1 }} />
@@ -111,7 +99,6 @@ export default function App() {
         <Pill top={952} text="Rate us!" textTop={0} />
 
         <p className="absolute right-0 top-[1094px] text-[20px] text-right text-[#ffffff75] w-[327px]" style={{ fontFamily: "'Courier New', Courier, monospace" }}>Made with Figma</p>
-      </div>
-    </div>
+    </Screen>
   )
 }
