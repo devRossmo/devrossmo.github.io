@@ -70,7 +70,7 @@ export default function Portfolio() {
         <Sample left={177} top={331} src="39a769cb0f4a918e.png" img="inset-0 w-full h-full object-bottom" />
         <Sample left={505} top={331} src="entity-textured.png" img="inset-0 w-full h-full" />
         <span className="absolute left-[449px] top-[444px] text-[66px] leading-[66px] text-white" style={courier}>→</span>
-        <p className={`${note} left-[790px] top-[331px]`} style={courier}>An entity I used for my game.</p>
+        <p className={`${note} left-[790px] top-[331px]`} style={{ fontFamily: "'Cascadia Mono:Regular'" }}>An entity I used for my game.</p>
 
         <Sample left={177} top={641} src="65e4376416a082b3.png" img="h-[88.26%] left-[-27.68%] top-[5.86%] w-[168.1%]" />
         <p className={`${note} left-[463px] top-[641px]`} style={courier}>An interactive pal I used for my game (WIP).</p>
