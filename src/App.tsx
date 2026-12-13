@@ -5,7 +5,7 @@ const W = 1728
 const H = 1117
 const semi = "font-['Cascadia_Mono:SemiBold'] font-semibold"
 
-const bg = `linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(102,102,102,0.2) 100%), linear-gradient(90deg, rgba(7,40,0,0.2), rgba(7,40,0,0.2)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1728 1117' preserveAspectRatio='none'><g transform='matrix(1.8437 55.82 -86.353 2.8522 864 558.5)'><foreignObject x='-199.6' y='-199.6' width='399.2' height='399.2'><div xmlns='http://www.w3.org/1999/xhtml' style='background-image: conic-gradient(from 90deg, rgb(0,0,0) -86.758%, rgb(6,6,6) -80.512%, rgb(13,13,13) -74.265%, rgb(26,26,26) -61.772%, rgb(51,51,51) -36.787%, rgb(77,77,77) -11.801%, rgb(102,102,102) 13.184%, rgb(77,77,77) 13.199%, rgb(51,51,51) 13.213%, rgb(26,26,26) 13.228%, rgb(13,13,13) 13.235%, rgb(6,6,6) 13.238%, rgb(0,0,0) 13.242%, rgb(6,6,6) 19.488%, rgb(13,13,13) 25.735%, rgb(26,26,26) 38.228%, rgb(51,51,51) 63.213%, rgb(77,77,77) 88.199%, rgb(102,102,102) 113.18%); opacity:0.2; height:100%; width:100%;'></div></foreignObject></g></svg>"), linear-gradient(90deg, rgb(20,20,20), rgb(20,20,20))`
+export const bg = `linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(102,102,102,0.2) 100%), linear-gradient(90deg, rgba(7,40,0,0.2), rgba(7,40,0,0.2)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1728 1117' preserveAspectRatio='none'><g transform='matrix(1.8437 55.82 -86.353 2.8522 864 558.5)'><foreignObject x='-199.6' y='-199.6' width='399.2' height='399.2'><div xmlns='http://www.w3.org/1999/xhtml' style='background-image: conic-gradient(from 90deg, rgb(0,0,0) -86.758%, rgb(6,6,6) -80.512%, rgb(13,13,13) -74.265%, rgb(26,26,26) -61.772%, rgb(51,51,51) -36.787%, rgb(77,77,77) -11.801%, rgb(102,102,102) 13.184%, rgb(77,77,77) 13.199%, rgb(51,51,51) 13.213%, rgb(26,26,26) 13.228%, rgb(13,13,13) 13.235%, rgb(6,6,6) 13.238%, rgb(0,0,0) 13.242%, rgb(6,6,6) 19.488%, rgb(13,13,13) 25.735%, rgb(26,26,26) 38.228%, rgb(51,51,51) 63.213%, rgb(77,77,77) 88.199%, rgb(102,102,102) 113.18%); opacity:0.2; height:100%; width:100%;'></div></foreignObject></g></svg>"), linear-gradient(90deg, rgb(20,20,20), rgb(20,20,20))`
 
 function NavButton({ left, label }: { left: number; label: string }) {
   return (
@@ -91,7 +91,7 @@ export default function App() {
             </div>
           </a>
         </div>
-        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="absolute max-w-none" style={{ left: 561.7, top: 761.4, width: 615.7, height: 326.1 }} />
+        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="absolute max-w-none pointer-events-none" style={{ left: 561.7, top: 761.4, width: 615.7, height: 326.1 }} />
 
         {/* Samples */}
         <div className="absolute flex items-center justify-center left-[1072.2px] top-[228.9px] w-[356.8px] h-[379.5px]">
