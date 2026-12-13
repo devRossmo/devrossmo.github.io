@@ -69,7 +69,7 @@ export default function App() {
 
         {/* CTA */}
         <div className="absolute flex items-center justify-center left-[792px] top-[718px] w-[762.9px] h-[308.4px]">
-          <a href="#portfolio" className="flex-none block relative cursor-pointer overflow-hidden rotate-[3.58deg] w-[747.9px] h-[262.2px]">
+          <a href="#portfolio" className="flex-none block relative cursor-pointer overflow-hidden rotate-[3.58deg] w-[747.9px] h-[262.2px] transition duration-200 hover:scale-105 active:scale-95">
             <div className="absolute left-0 top-0 w-[749.2px] h-[261.8px] rounded-[150px] bg-[#d9d9d9]" />
             <p className={`${semi} absolute left-[373.8px] -translate-x-1/2 top-[14px] w-[590px] h-[194px] text-[96px] text-center text-black`}>Check Portfolio</p>
             <div className="absolute flex items-center justify-center left-[585.9px] top-[60.2px] w-[68.8px] h-[37.4px]">
