@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { bg } from './App'
+import App from './Introduction'
 
 const A = '/assets'
 const W = 1728
