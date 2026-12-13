@@ -7,7 +7,7 @@ export const bg = `linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(102,102,102,
 
 function NavButton({ left, label }: { left: number; label: string }) {
   return (
-    <button className="absolute h-[118px] w-[283px] cursor-pointer" style={{ left, top: 36 }}>
+    <button className="absolute h-[118px] w-[283px] cursor-pointer" style={{ left, top: 36 }} transition duration-200 hover:scale-110 active:scale-95>
       <img alt="" src={`${A}/771a6f74060bfbfd.svg`} className="absolute left-0 top-0 h-[123px] w-[283px] max-w-none" />
       <span className="absolute left-[calc(50%-110.5px)] top-[calc(50%-35px)] text-[18px] text-[#bce878] font-['Cascadia_Mono:SemiBold'] font-semibold">{'>>>'}</span>
       <span className="absolute h-px w-[180px] bg-[#bce878] left-[calc(50%+21.5px-90px)] top-[calc(50%-24.5px)]" />
