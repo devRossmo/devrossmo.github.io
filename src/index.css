@@ -41,7 +41,7 @@
   to   { opacity: 1; }
 }
 .appear {
-  animation: fade-in 1s ease-in 0.8s both;
+  animation: fade-in 1s ease-in 0.2s both;
 }
 
 body { background: #141414; margin: 0; overflow-x: hidden; }
