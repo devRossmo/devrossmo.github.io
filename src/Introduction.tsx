@@ -5,9 +5,9 @@ const semi = "font-['Cascadia_Mono:SemiBold'] font-semibold"
 
 export const bg = `linear-gradient(180deg, rgba(0,0,0,0.2) 0%, rgba(102,102,102,0.2) 100%), linear-gradient(90deg, rgba(7,40,0,0.2), rgba(7,40,0,0.2)), url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1728 1117' preserveAspectRatio='none'><g transform='matrix(1.8437 55.82 -86.353 2.8522 864 558.5)'><foreignObject x='-199.6' y='-199.6' width='399.2' height='399.2'><div xmlns='http://www.w3.org/1999/xhtml' style='background-image: conic-gradient(from 90deg, rgb(0,0,0) -86.758%, rgb(6,6,6) -80.512%, rgb(13,13,13) -74.265%, rgb(26,26,26) -61.772%, rgb(51,51,51) -36.787%, rgb(77,77,77) -11.801%, rgb(102,102,102) 13.184%, rgb(77,77,77) 13.199%, rgb(51,51,51) 13.213%, rgb(26,26,26) 13.228%, rgb(13,13,13) 13.235%, rgb(6,6,6) 13.238%, rgb(0,0,0) 13.242%, rgb(6,6,6) 19.488%, rgb(13,13,13) 25.735%, rgb(26,26,26) 38.228%, rgb(51,51,51) 63.213%, rgb(77,77,77) 88.199%, rgb(102,102,102) 113.18%); opacity:0.2; height:100%; width:100%;'></div></foreignObject></g></svg>"), linear-gradient(90deg, rgb(20,20,20), rgb(20,20,20))`
 
-function NavButton({ left, label }: { left: number; label: string }) {
+function NavButton({ left, label, href }: { left: number; label: string; href?: string }) {
   return (
-    <button className="absolute h-[118px] w-[283px] cursor-pointer transition duration-200 hover:scale-110 active:scale-95" style={{ left, top: 36 }}>
+    <button onClick={() => { if (href) window.location.hash = href }} className="absolute h-[118px] w-[283px] cursor-pointer transition duration-200 hover:scale-110 active:scale-95" style={{ left, top: 36 }}>
       <img alt="" src={`${A}/771a6f74060bfbfd.svg`} className="absolute left-0 top-0 h-[123px] w-[283px] max-w-none" />
       <span className="absolute left-[calc(50%-110.5px)] top-[calc(50%-35px)] text-[18px] text-[#bce878] font-['Cascadia_Mono:SemiBold'] font-semibold">{'>>>'}</span>
       <span className="absolute h-px w-[180px] bg-[#bce878] left-[calc(50%+21.5px-90px)] top-[calc(50%-24.5px)]" />
@@ -38,7 +38,7 @@ export default function App() {
         </div>
 
         <NavButton left={1287} label="Payment Methods" />
-        <NavButton left={948} label="Contact Me" />
+        <NavButton left={948} label="Contact Me" href="#contact" />
 
         {/* Heading */}
         <div className="slide-in absolute flex items-center justify-center left-[71px] top-[212px] w-[1004.9px] h-[553.1px]">
