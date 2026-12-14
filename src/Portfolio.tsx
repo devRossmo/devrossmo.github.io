@@ -65,7 +65,8 @@ export default function Portfolio() {
 
         <Sample left={177} top={641} src="65e4376416a082b3.png" img="h-[88.26%] left-[-27.68%] top-[5.86%] w-[168.1%]" />
         <p className={`${note} left-[463px] top-[641px]`} style={{ fontFamily: "'Cascadia Mono:Regular'" }}>An interactive pal I used for my game (WIP).</p>
-
+        </div>
+        </div>
         <p className="absolute left-[167px] top-[1073px] text-[20px] text-white" style={courier}>Projects shown won’t be given in commissions.</p>
         <p className="absolute right-0 top-[1094px] w-[327px] text-right text-[20px] text-[#ffffff75]" style={courier}>Made with Figma</p>
     </Screen>
