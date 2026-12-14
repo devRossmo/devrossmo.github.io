@@ -56,7 +56,7 @@ export default function Portfolio() {
         <div className="absolute left-[158px] top-[227px] w-[5px] h-[869px] bg-white" />
 
         {/* Work */}
-        <div className="absolute left-0 top-[315px] w-full h-[750px] overflow-y-auto">
+        <div className="nice-scroll absolute left-0 top-[315px] w-full h-[750px] overflow-y-auto">
         <div className="relative -mt-[315px] h-[1600px]">
         <Sample left={177} top={331} src="39a769cb0f4a918e.png" img="inset-0 w-full h-full object-bottom" />
         <Sample left={505} top={331} src="entity-textured.png" img="inset-0 w-full h-full" />
