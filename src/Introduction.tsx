@@ -41,7 +41,7 @@ export default function App() {
         <NavButton left={948} label="Contact Me" />
 
         {/* Heading */}
-        <div className="absolute flex items-center justify-center left-[71px] top-[212px] w-[1004.9px] h-[553.1px]">
+        <div className="slide-in absolute flex items-center justify-center left-[71px] top-[212px] w-[1004.9px] h-[553.1px]">
           <p className={`${semi} flex-none -rotate-[5.1deg] w-[967px] h-[469px] text-white leading-[0]`}>
             <span className="text-[128px] leading-[1.13]">I’m a </span>
             <span className="text-[138px] leading-[1.13]">3D</span>
