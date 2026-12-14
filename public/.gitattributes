@@ -1,3 +1,4 @@
 # AgentPlat packages this default favicon directly from source without LFS hydration.
 favicon.png -filter -diff -merge -text
 assets/entity-textured.png -filter -diff -merge -text
+assets/39a769cb0f4a918e.png -filter -diff -merge -text
