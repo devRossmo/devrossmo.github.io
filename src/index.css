@@ -51,6 +51,17 @@
 .appear {
   animation: fade-in 1s ease-in 0.2s both;
 }
+/* Slide up: starts lower */
+.slide-up { animation: slide-up 1s cubic-bezier(0.16, 1, 0.3, 1) both; }
+@keyframes slide-up {
+  from { opacity: 0; translate: 0 100px; }
+}
+
+/* Slide down: starts higher */
+.slide-down { animation: slide-down 1s cubic-bezier(0.16, 1, 0.3, 1) both; }
+@keyframes slide-down {
+  from { opacity: 0; translate: 0 -100px; }
+}
 
 body { background: #141414; margin: 0; overflow-x: hidden; }
 .dotted {
