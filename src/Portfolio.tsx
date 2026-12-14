@@ -39,11 +39,11 @@ export default function Portfolio() {
         ].map(({ text, right, href }) => (
           <div key={text}>
             {href ? (
-              <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer`} style={{ right: W - right }}>{text}</a>
+              <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer hover:text-green-500`} style={{ right: W - right }}>{text}</a>
             ) : (
-              <span className={`${semi} top-[126px] text-[40px] leading-[46px]`} style={{ right: W - right, color: 'green' }}>{text}</span>
+              <span className={`${semi} top-[126px] text-[40px] leading-[46px] hover:text-green-500`} style={{ right: W - right }}>{text}</span>
             )}
-            <div className="absolute top-[126px] h-[46px] w-px bg-white" style={{ left: right + 9, color: 'green' }} />
+            <div className="absolute top-[126px] h-[46px] w-px bg-white" style={{ left: right + 9 }} />
           </div>
         ))}
 
