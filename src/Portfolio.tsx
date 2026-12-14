@@ -37,7 +37,7 @@ export default function Portfolio() {
           { text: 'GUI Profi', right: 1329 },
           { text: 'Software', right: 1561 },
         ].map(({ text, right, href }) => (
-          <div key={text}>
+          <div key={text} className="menu-fade">
             {href ? (
               <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer hover:text-[#BCE878]`} style={{ right: W - right }}>{text}</a>
             ) : (
@@ -48,15 +48,15 @@ export default function Portfolio() {
         ))}
 
         {/* Title and lines */}
-        <p className={`${semi} left-[177px] top-[227px] leading-[88px]`}>
+        <p className={`slide-in ${semi} left-[177px] top-[227px] leading-[88px]`}>
           <span className="text-[74px]">3D</span>
           <span className="text-[64px]"> Modelling &amp; Advanced Texturing</span>
         </p>
-        <div className="absolute left-[144px] top-[310px] w-[1426px] h-[5px] bg-white" />
+        <div className="slide-in absolute left-[144px] top-[310px] w-[1426px] h-[5px] bg-white" />
         <div className="absolute left-[158px] top-[227px] w-[5px] h-[869px] bg-white" />
 
         {/* Work */}
-        <div className="nice-scroll absolute left-0 top-[315px] w-full h-[750px] overflow-y-auto">
+        <div className="slide-up nice-scroll absolute left-0 top-[315px] w-full h-[750px] overflow-y-auto">
         <div className="relative -mt-[315px] h-[1600px]">
         <Sample left={177} top={331} src="39a769cb0f4a918e.png" img="inset-0 w-full h-full object-bottom" />
         <Sample left={505} top={331} src="entity-textured.png" img="inset-0 w-full h-full" />

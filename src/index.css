@@ -68,3 +68,9 @@ body { background: #141414; margin: 0; overflow-x: hidden; }
   background-image: radial-gradient(circle, rgba(255,255,255,0.2) 2.1px, transparent 2.2px);
   background-size: 22px 22px;
 }
+
+/* Portfolio page: menu texts fade in */
+.menu-fade { animation: menu-fade 1.2s ease-in both; }
+@keyframes menu-fade {
+  from { opacity: 0; }
+}
