@@ -2,3 +2,4 @@
 favicon.png -filter -diff -merge -text
 assets/entity-textured.png -filter -diff -merge -text
 assets/39a769cb0f4a918e.png -filter -diff -merge -text
+assets/evoIndicator.png -filter -diff -merge -text
