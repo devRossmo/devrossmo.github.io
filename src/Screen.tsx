@@ -19,7 +19,7 @@ export default function Screen({ background, children }: { background: string; c
 
   return (
     <div className="fixed inset-0 overflow-hidden" style={{ backgroundImage: background }}>
-      <div className="dotted absolute inset-0 blur-[2px]" />
+      <div className="dotted absolute inset-0" />
       <div
         className="absolute left-1/2 top-1/2 leading-[1.13]"
         style={{ width: W, height: H, transform: `translate(-50%, -50%) scale(${scale})` }}
