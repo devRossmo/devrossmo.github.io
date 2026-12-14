@@ -41,9 +41,9 @@ export default function Portfolio() {
             {href ? (
               <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer`} style={{ right: W - right }}>{text}</a>
             ) : (
-              <span className={`${semi} top-[126px] text-[40px] leading-[46px]`} style={{ right: W - right }}>{text}</span>
+              <span className={`${semi} top-[126px] text-[40px] leading-[46px]`} style={{ right: W - right, color: 'green' }}>{text}</span>
             )}
-            <div className="absolute top-[126px] h-[46px] w-px bg-white" style={{ left: right + 9 }} />
+            <div className="absolute top-[126px] h-[46px] w-px bg-white" style={{ left: right + 9, color: 'green' }} />
           </div>
         ))}
 
