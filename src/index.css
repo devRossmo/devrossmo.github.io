@@ -19,6 +19,15 @@
   font-weight: 200 700;
   font-style: normal;
 }
+/* Exponention tween */
+@keyframes slide-in {
+  from { opacity: 0; translate: -200px 0; }
+  to   { opacity: 1; translate: 0 0; }
+}
+.slide-in {
+  animation: slide-in 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
 body { background: #141414; margin: 0; overflow-x: hidden; }
 .dotted {
   background-image: radial-gradient(circle, rgba(255,255,255,0.14) 1.5px, transparent 1.6px);
