@@ -60,7 +60,7 @@ export default function Portfolio() {
         <div className="relative -mt-[315px] h-[1600px]">
         <Sample left={177} top={331} src="39a769cb0f4a918e.png" img="inset-0 w-full h-full object-bottom" />
         <Sample left={505} top={331} src="entity-textured.png" img="inset-0 w-full h-full" />
-        <span className="absolute left-[449px] top-[444px] text-[66px] leading-[66px] text-white" style={courier}>→</span>
+        <img alt="" src={`${A}/evoIndicator.png`} className="absolute left-[451px] top-[457px] w-[58px] h-[42px] max-w-none" />
         <p className={`${note} left-[790px] top-[331px]`} style={{ fontFamily: "'Cascadia Mono:Regular'" }}>An entity I used for my game.</p>
 
         <Sample left={177} top={641} src="65e4376416a082b3.png" img="h-[88.26%] left-[-27.68%] top-[5.86%] w-[168.1%]" />
