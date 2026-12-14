@@ -79,7 +79,7 @@ export default function App() {
             </div>
           </a>
         </div>
-        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="absolute max-w-none pointer-events-none" style={{ left: 561.7, top: 761.4, width: 615.7, height: 326.1 }} />
+        <img alt="" src={`${A}/ffac027b70748ad9.svg`} className="fade-in absolute max-w-none pointer-events-none" style={{ left: 561.7, top: 761.4, width: 615.7, height: 326.1 }} />
 
         {/* Samples */}
         <div className="absolute flex items-center justify-center left-[1072.2px] top-[228.9px] w-[356.8px] h-[379.5px]">
