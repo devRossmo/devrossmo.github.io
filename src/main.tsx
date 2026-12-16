@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import ReactDOM from 'react-dom/client'
 import App from './Introduction'
-import Portfolio from './Portfolio'
+import Portfolio from './3DProfi'
 import ContactInfo from './ContactInfo'
 import './index.css'
 
@@ -18,8 +18,8 @@ function Pages() {
     return () => window.removeEventListener('hashchange', change)
   }, [])
 
-  if (hash === '#3d-profile') return <Portfolio />
-  if (hash === '#contact') return <ContactInfo />
+  if (hash === '#3d-profile') return <3DProfi />
+  if (hash === '#contact-info') return <ContactInfo />
   return <App />
 }
 
