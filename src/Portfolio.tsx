@@ -33,7 +33,7 @@ export default function Portfolio() {
         {/* Menu bar */}
         {[
           { text: 'Menu', right: 865, href: '#' },
-          { text: '3D Profi', right: 1097 },
+          { text: '3D Profi', right: 1097, href: '#portfolio' },
           { text: 'GUI Profi', right: 1329 },
           { text: 'Software', right: 1561 },
         ].map(({ text, right, href }) => (
