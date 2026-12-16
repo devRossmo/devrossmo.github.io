@@ -5,7 +5,7 @@ import Portfolio from './Portfolio'
 import ContactInfo from './ContactInfo'
 import './index.css'
 
-// Shows the page that matches the address: #portfolio, #contact or the home page.
+// Shows the page that matches the address: #3d-profile, #contact or the home page.
 function Pages() {
   const [hash, setHash] = useState(window.location.hash)
 
@@ -18,7 +18,7 @@ function Pages() {
     return () => window.removeEventListener('hashchange', change)
   }, [])
 
-  if (hash === '#portfolio') return <Portfolio />
+  if (hash === '#3d-profile') return <Portfolio />
   if (hash === '#contact') return <ContactInfo />
   return <App />
 }
