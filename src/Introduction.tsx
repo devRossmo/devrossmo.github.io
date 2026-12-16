@@ -38,7 +38,7 @@ export default function App() {
         </div>
 
         <NavButton left={1287} label="Payment Methods" />
-        <NavButton left={948} label="Contact Me" href="#contact" />
+        <NavButton left={948} label="Contact Me" href="#contact-info" />
 
         {/* Heading */}
         <div className="slide-in absolute flex items-center justify-center left-[71px] top-[212px] w-[1004.9px] h-[553.1px]">
