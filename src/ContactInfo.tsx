@@ -57,10 +57,12 @@ export default function ContactInfo() {
           </div>
         ))}
 
-        <p className={`${regular} left-0 w-full top-[272px] text-center text-[128px] leading-[149px]`}>Contact Me</p>
+        <p className={`slide-down ${regular} left-0 w-full top-[272px] text-center text-[128px] leading-[149px]`}>Contact Me</p>
         <div className="absolute left-[109px] top-[446px] w-[8px] h-[599px] bg-white" />
 
-        <p className={`${regular} left-[141px] top-[466px] text-[58px] leading-[67px]`}>Accessible Socials:</p>
+        <p className={`slide-in ${regular} left-[141px] top-[466px] text-[58px] leading-[67px]`}>Accessible Socials:</p>
+        {/* Discord area slides up as one group */}
+        <div className="slide-up absolute inset-0 pointer-events-none">
         <img alt="Discord" src={`${A}/contact/discord.png`} className="absolute left-[168px] top-[559px] w-[122px] h-[122px]" />
         <p className={`${regular} left-[308px] top-[578px] text-[36px] leading-[42px]`}>@rossmo_not_online</p>
         <p className={`${regular} left-[308px] top-[636px] text-[36px] leading-[42px]`}>Online Presence:</p>
@@ -72,6 +74,7 @@ export default function ContactInfo() {
           src={`${A}/contact/${status}.png`}
           className="absolute left-[654px] top-[636px] w-[45px] h-[45px] object-contain"
         />
+        </div>
 
         <p className="absolute right-0 top-[1094px] w-[327px] text-right text-[20px] text-[#ffffff75]" style={courier}>Made with Figma</p>
     </Screen>
