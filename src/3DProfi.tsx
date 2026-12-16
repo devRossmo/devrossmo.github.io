@@ -39,7 +39,7 @@ export default function Portfolio() {
         ].map(({ text, right, href }) => (
           <div key={text} className="menu-fade">
             {href ? (
-              <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer text-[#BCE878]`} style={{ right: W - right }}>{text}</a>
+              <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer hover:text-[#BCE878] ${text === '3D Profi' ? 'text-[#BCE878]' : ''}` style={{ right: W - right }}>{text}</a>
             ) : (
               <span className={`${semi} top-[126px] text-[40px] leading-[46px] hover:text-[#BCE878]`} style={{ right: W - right }}>{text}</span>
             )}
