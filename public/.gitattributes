@@ -5,3 +5,5 @@ assets/39a769cb0f4a918e.png -filter -diff -merge -text
 assets/evoIndicator.png -filter -diff -merge -text
 
 assets/contact/*.png -filter -diff -merge -text
+
+assets/payment/*.png -filter -diff -merge -text

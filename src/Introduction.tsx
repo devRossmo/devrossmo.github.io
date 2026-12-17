@@ -37,7 +37,7 @@ export default function App() {
           <img alt="" src={`${A}/14333e5e0e70fcec.svg`} className="absolute max-w-none w-full" style={{ top: -1 }} />
         </div>
 
-        <NavButton left={1287} label="Payment Methods" />
+        <NavButton left={1287} label="Payment Methods" href="#payment-info" />
         <NavButton left={948} label="Contact Me" href="#contact-info" />
 
         {/* Heading */}
