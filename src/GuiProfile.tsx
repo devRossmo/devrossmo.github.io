@@ -35,7 +35,7 @@ export default function GuiProfile() {
         ))}
 
         {/* "Still in the works" stamp */}
-        <div className="absolute left-[158px] top-[342px] w-[1386px] h-[566px] flex items-center justify-center">
+        <div className="slide-up absolute left-[158px] top-[342px] w-[1386px] h-[566px] flex items-center justify-center">
           <div className="flex-none -rotate-[7.94deg] border-8 border-solid border-white w-[1346px] h-[383px]" />
         </div>
         <div className="absolute left-[229px] top-[406px] w-[1271px] h-[438px] flex items-center justify-center">
@@ -44,7 +44,7 @@ export default function GuiProfile() {
               className="w-[1245px] h-[309px] text-center text-[128px] leading-[normal] text-transparent"
               style={{ fontFamily: "'Hanalei Fill', cursive", WebkitTextStroke: '10px white' }}
             >
-              GUI Profile is still in the works...
+              GUI Profile is currently WIP
             </p>
           </div>
         </div>
