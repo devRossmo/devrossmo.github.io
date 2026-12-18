@@ -24,7 +24,7 @@ export default function GuiProfile() {
           { text: 'GUI Profi', right: 1329, href: '#gui-profile' },
           { text: 'Softwares', right: 1561 },
         ].map(({ text, right, href }) => (
-          <div key={text}>
+          <div key={text} className="menu-fade">
             {href ? (
               <a href={href} className={`${semi} top-[126px] text-[40px] leading-[46px] cursor-pointer hover:text-[#BCE878] ${text === 'GUI Profi' ? 'text-[#BCE878]!' : ''}`} style={{ right: W - right }}>{text}</a>
             ) : (
