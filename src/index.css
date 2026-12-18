@@ -74,3 +74,11 @@ body { background: #141414; margin: 0; overflow-x: hidden; }
 @keyframes menu-fade {
   from { opacity: 0; }
 }
+
+/* Font for the GUI Profile stamp (SIL Open Font License) */
+@font-face {
+  font-family: 'Hanalei Fill';
+  src: url('/fonts/HanaleiFill.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+}

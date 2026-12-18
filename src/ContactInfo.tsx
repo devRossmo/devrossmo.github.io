@@ -44,7 +44,7 @@ export default function ContactInfo() {
         {[
           { text: 'Menu', right: 865, href: '#' },
           { text: '3D Profi', right: 1097, href: '#3d-profile' },
-          { text: 'GUI Profi', right: 1329 },
+          { text: 'GUI Profi', right: 1329, href: '#gui-profile' },
           { text: 'Software', right: 1561 },
         ].map(({ text, right, href }) => (
           <div key={text}>
