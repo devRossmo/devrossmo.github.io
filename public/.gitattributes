@@ -3,6 +3,12 @@ favicon.png -filter -diff -merge -text
 assets/entity-textured.png -filter -diff -merge -text
 assets/39a769cb0f4a918e.png -filter -diff -merge -text
 assets/evoIndicator.png -filter -diff -merge -text
+assets/softwares/claude.png -filter -diff -merge -text
+assets/softwares/figma.png -filter -diff -merge -text
+assets/softwares/blender.png -filter -diff -merge -text
+assets/softwares/ambientcg.png -filter -diff -merge -text
+assets/softwares/gimp.png -filter -diff -merge -text
+assets/softwares/github.png -filter -diff -merge -text
 
 assets/contact/*.png -filter -diff -merge -text
 
