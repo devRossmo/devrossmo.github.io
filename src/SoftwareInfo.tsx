@@ -15,7 +15,7 @@ const softwares = [
   { file: 'github.png', name: 'GitHub', text: 'Website hosted for free through GitHub Pages - recommended!' },
   { file: 'blender.png', name: 'Blender', text: 'Primary software for 3D design' },
   { file: 'ambientcg.png', name: 'AmbientCG', text: 'Open source provider of PBR materials for Blender' },
-  { file: 'gimp.png', name: 'GIMP', w: 130, h: 113, text: 'Software for art: GUI design in Figma and custom texturing in Blender' },
+  { file: 'gimp.png', name: 'GIMP', w: 104, h: 91, text: 'Software for art: GUI design in Figma and custom texturing in Blender' },
 ]
 
 const LOGO = 92 // logo size in px
