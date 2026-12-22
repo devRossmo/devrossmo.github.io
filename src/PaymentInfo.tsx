@@ -23,7 +23,7 @@ export default function PaymentInfo() {
           { text: 'Menu', right: 865, href: '#' },
           { text: '3D Profi', right: 1097, href: '#3d-profile' },
           { text: 'GUI Profi', right: 1329, href: '#gui-profile' },
-          { text: 'Softwares', right: 1561 },
+          { text: 'Softwares', right: 1561, href: '#software-info' },
         ].map(({ text, right, href }) => (
           <div key={text} className="menu-fade">
             {href ? (

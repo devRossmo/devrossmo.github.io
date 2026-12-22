@@ -5,9 +5,10 @@ import Portfolio from './3DProfi'
 import ContactInfo from './ContactInfo'
 import PaymentInfo from './PaymentInfo'
 import GuiProfile from './GuiProfile'
+import SoftwareInfo from './SoftwareInfo'
 import './index.css'
 
-// Shows the page that matches the address: #3d-profile, #contact-info, #payment-info, #gui-profile or the home page.
+// Shows the page that matches the address: #3d-profile, #contact-info, #payment-info, #gui-profile, #software-info or the home page.
 function Pages() {
   const [hash, setHash] = useState(window.location.hash)
 
@@ -24,6 +25,7 @@ function Pages() {
   if (hash === '#contact-info') return <ContactInfo />
   if (hash === '#payment-info') return <PaymentInfo />
   if (hash === '#gui-profile') return <GuiProfile />
+  if (hash === '#software-info') return <SoftwareInfo />
   return <App />
 }
 
