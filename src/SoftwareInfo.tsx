@@ -8,13 +8,14 @@ const regular = "absolute font-['Cascadia_Mono:Regular'] text-white whitespace-n
 const courier = { fontFamily: "'Courier New', Courier, monospace" }
 
 // One row per software: logo on the left, short description on the right.
+// w and h make a logo bigger than the normal 92px square (GIMP's icon is wider).
 const softwares = [
   { file: 'figma.png', name: 'Figma', text: 'Used for designing the portfolio and as my primary GUI creator' },
   { file: 'claude.png', name: 'Claude', text: 'Used to turn the final portfolio design into a website and to teach me the concepts' },
   { file: 'github.png', name: 'GitHub', text: 'Website hosted for free through GitHub Pages - recommended!' },
   { file: 'blender.png', name: 'Blender', text: 'Primary software for 3D design' },
   { file: 'ambientcg.png', name: 'AmbientCG', text: 'Open source provider of PBR materials for Blender' },
-  { file: 'gimp.png', name: 'GIMP', text: 'Software for art: GUI design in Figma and custom texturing in Blender' },
+  { file: 'gimp.png', name: 'GIMP', w: 115, h: 100, text: 'Software for art: GUI design in Figma and custom texturing in Blender' },
 ]
 
 const LOGO = 92 // logo size in px
@@ -50,13 +51,13 @@ export default function SoftwareInfo() {
 
         {/* The software list slides up as one group */}
         <div className="slide-up absolute inset-0 pointer-events-none">
-          {softwares.map(({ file, name, text }, i) => (
+          {softwares.map(({ file, name, text, w = LOGO, h = LOGO }, i) => (
             <div key={name}>
               <img
                 alt={name}
                 src={`${A}/softwares/${file}`}
                 className="absolute left-[145px] object-contain"
-                style={{ top: TOP + i * STEP, width: LOGO, height: LOGO }}
+                style={{ top: TOP + i * STEP + (LOGO - h) / 2, width: w, height: h }}
               />
               <p
                 className="absolute left-[265px] w-[1295px] flex items-center font-['Cascadia_Mono:Regular'] text-white text-[28px] leading-[33px]"
