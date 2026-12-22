@@ -12,7 +12,7 @@ export default function PaymentInfo() {
     <Screen background={bg}>
         {/* Header */}
         <img alt="" src={`${A}/14333e5e0e70fcec.svg`} className="absolute left-[158px] top-[171px] w-[1412px] max-w-none" />
-        <div className={`${semi} left-[177px] top-[38px] leading-[normal]`}>
+        <div className={`${semi} absolute left-[177px] top-[38px] w-[404px] h-[118px] text-white`}>
           <p className="text-[64px]">devRossmo</p>
           <p className="text-[40px]">Game Designer</p>
         </div>
