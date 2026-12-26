@@ -70,7 +70,6 @@ export default function Portfolio() {
         <Sample left={177} top={951} src="flashlight_square.png" img="inset-0 w-full h-full object-cover" />
         <Sample left={505} top={951} src="flashlight_glow_square.png" img="inset-0 w-full h-full object-cover" />
         <img alt="" src={`${A}/evoIndicator.png`} className="absolute left-[451px] top-[1077px] w-[58px] h-[42px] max-w-none" />
-        <p className={`${note} left-[790px] top-[951px]`} style={{ fontFamily: "'Cascadia Mono:Regular'" }}>A flashlight I used for my game.</p>
         </div>
         </div>
         <p className="absolute left-[167px] top-[1073px] text-[20px] text-white" style={courier}>Projects shown won’t be given in commissions.</p>
