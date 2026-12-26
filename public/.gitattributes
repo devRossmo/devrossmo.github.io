@@ -10,7 +10,7 @@ assets/softwares/ambientcg.png -filter -diff -merge -text
 assets/softwares/gimp.png -filter -diff -merge -text
 assets/softwares/github.png -filter -diff -merge -text
 assets/flashlight_glow_square.png -filter -diff -merge -text
-assets/flashlight_square.png -diff -merge -text
+assets/flashlight_square.png -filter -diff -merge -text
 
 assets/contact/*.png -filter -diff -merge -text
 
