@@ -70,6 +70,9 @@ export default function Portfolio() {
         <Sample left={177} top={951} src="flashlight_square.png" img="inset-0 w-full h-full object-cover" />
         <Sample left={505} top={951} src="flashlight_glow_square.png" img="inset-0 w-full h-full object-cover" />
         <img alt="" src={`${A}/evoIndicator.png`} className="absolute left-[451px] top-[1077px] w-[58px] h-[42px] max-w-none" />
+
+        {/* Door knob (no caption) */}
+        <Sample left={177} top={1261} src="doorknob_rust.png" img="inset-0 w-full h-full object-cover" />
         </div>
         </div>
         <p className="absolute left-[167px] top-[1073px] text-[20px] text-white" style={courier}>Projects shown won’t be given in commissions.</p>

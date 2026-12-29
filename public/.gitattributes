@@ -17,3 +17,5 @@ assets/contact/*.png -filter -diff -merge -text
 assets/payment/*.png -filter -diff -merge -text
 
 fonts/*.woff2 -filter -diff -merge -text
+
+assets/doorknob_rust.png -filter -diff -merge -text
