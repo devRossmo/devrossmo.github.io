@@ -10,11 +10,11 @@ const courier = { fontFamily: "'Courier New', Courier, monospace" }
 // One row per software: logo on the left, short description on the right.
 // w and h make a logo bigger than the normal 92px square (GIMP's icon is wider); it stays centred on the same line as the others.
 const softwares = [
-  { file: 'figma.png', name: 'Figma', text: 'Used for designing the portfolio and as my primary GUI creator' },
-  { file: 'claude.png', name: 'Claude', text: 'Used to turn the final portfolio design into a website and to teach me the concepts' },
-  { file: 'github.png', name: 'GitHub', text: 'Website hosted for free through GitHub Pages - recommended!' },
-  { file: 'blender.png', name: 'Blender', text: 'Primary software for 3D design' },
-  { file: 'ambientcg.png', name: 'AmbientCG', text: 'Open source provider of PBR materials for Blender' },
+  { file: 'figma.png', name: 'Figma', text: 'Used for the portfolio design and as my primary GUI software.' },
+  { file: 'claude.png', name: 'Claude', text: 'Used to turn the final portfolio design into a website and to learn.' },
+  { file: 'github.png', name: 'GitHub', text: 'Website hosted for free through GitHub Pages.' },
+  { file: 'blender.png', name: 'Blender', text: 'Primary software for 3D design and advanced shading.' },
+  { file: 'ambientcg.png', name: 'AmbientCG', text: 'Library of PBR materials.' },
   { file: 'gimp.png', name: 'GIMP', w: 104, h: 91, text: 'Software for art: GUI design in Figma and custom texturing in Blender' },
 ]
 
